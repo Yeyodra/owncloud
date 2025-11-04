@@ -11,4 +11,5 @@ occ --no-warnings config:system:set onlyoffice DocumentServerUrl --value="/ds-vp
 occ --no-warnings config:system:set onlyoffice DocumentServerInternalUrl --value="http://onlyoffice-document-server/"
 occ --no-warnings config:system:set onlyoffice StorageUrl --value="http://nginx-server/"
 occ --no-warnings config:system:set onlyoffice jwt_secret --value="secret"
+occ --no-warnings config:system:set trusted_domains 2 --value="superpolitely-bristleless-olga.ngrok-free.dev"
 tail -f /tmp/server.log

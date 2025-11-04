@@ -11,7 +11,7 @@ services:
     networks:
       - onlyoffice
     environment:
-      - OWNCLOUD_TRUSTED_DOMAINS=localhost,nginx-server
+      - OWNCLOUD_TRUSTED_DOMAINS=localhost,nginx-server,superpolitely-bristleless-olga.ngrok-free.dev
     volumes:
       - ./onlyoffice:/tmp/onlyoffice
       - ./run.sh:/run.sh
